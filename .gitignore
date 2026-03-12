@@ -1,0 +1,59 @@
+# Editors
+.vscode/
+.idea/
+.Rproj.user/
+*.Rproj
+
+# Mac/OSX
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+*.spec
+
+# Environments
+.env
+.venv
+.venv3*
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# R
+.Rhistory
+.RData
+.Rproj.user
+
+# Temp files
+~$*.*
+*.zip
+*.log
+*.lst
+*.html
+
+# Archive / dev
+archive/
+develop/
+cdisc-rules-engine-*/
+
+# CORE engine (clone separately)
+cdisc-rules-engine/
+
+# Ignore local rules
+resources/cache/custom_rules_dictionary.pkl
+resources/cache/custom_rules.pkl
+
+# CORE reports
+CORE-Report*.xlsx
+CORE-Report*.json
+
+logs
+~$CORE-*.xlsx

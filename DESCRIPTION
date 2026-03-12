@@ -1,0 +1,28 @@
+Package: cdiscoreR
+Title: CDISC Open Rules Engine (CORE) Interface for R
+Version: 0.1.0
+Authors@R: 
+    person("Saikrishnareddy", "Yengannagari", , "saikrishnareddy.sky@gmail.com", role = c("aut", "cre"))
+Description: Provides native R bindings to the CDISC Open Rules Engine (CORE) 
+    v0.15 via reticulate. Enables SDTM, ADaM, SEND, and USDM dataset 
+    validation against CDISC conformance rules directly from R without 
+    touching the command line. Returns results as tidy tibbles for seamless 
+    integration with the pharmaverse ecosystem.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    reticulate (>= 1.30),
+    jsonlite,
+    tibble,
+    dplyr,
+    cli,
+    rlang
+Suggests:
+    testthat (>= 3.0.0),
+    withr,
+    knitr
+Config/testthat/edition: 3
+URL: https://github.com/kusy2009/cdiscoreR
+BugReports: https://github.com/kusy2009/cdiscoreR/issues
